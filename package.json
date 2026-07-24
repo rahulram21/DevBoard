@@ -1,0 +1,27 @@
+{
+  "name": "devboard",
+  "version": "1.0.0",
+  "description": "A devboard for logging",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahulram21/DevBoard.git"
+  },
+  "author": "rahul.tv",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/rahulram21/DevBoard/issues"
+  },
+  "homepage": "https://github.com/rahulram21/DevBoard#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.4",
+    "nodemon": "^3.1.14"
+  }
+}
