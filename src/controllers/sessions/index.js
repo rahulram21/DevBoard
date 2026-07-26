@@ -75,3 +75,20 @@ export async function updateSession(req, res) {
         res.status(500).json({ error: error.message });
     }
 }
+
+export async function deleteSession(req, res) {
+    try {
+        const { sessionId } = req.params;
+        if (!sessionId) {
+            return res.status(400).json({ error: "Session ID is mandatory" });
+        }
+        const softDeleteSession = await sessionModel.findByIdAndUpdate(sessionId, {deleted: true}, {new: true});
+        if(softDeleteSession){
+            res.status(200).json({ message: `Deleted session: ${softDeleteSession?._id} successfully`});
+        }
+                
+    } catch (error) {
+        console.error("Err with deleteSession", error);
+        res.status(500).json({ error: error.message });
+    }
+}

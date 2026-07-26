@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { createUser, loginUser } from "../controllers/auth/index.js";
 import { authenticateToken } from "../middleware/index.js";
-import { createSession, getSessions, updateSession } from "../controllers/sessions/index.js";
+import { createSession, getSessions, updateSession, deleteSession } from "../controllers/sessions/index.js";
 
 const router = Router();
 
@@ -13,5 +13,6 @@ router.post('/login-user', (req, res) => loginUser(req, res));
 router.post('/create-session', authenticateToken, createSession);
 router.post('/get-sessions', authenticateToken, getSessions);
 router.put('/update-session/:sessionId', authenticateToken, updateSession);
+router.put('/delete-session/:sessionId', authenticateToken, deleteSession);
 
 export default router;
