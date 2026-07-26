@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/rahulram21/DevBoard#readme",
   "dependencies": {
+    "dayjs": "^1.11.21",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
